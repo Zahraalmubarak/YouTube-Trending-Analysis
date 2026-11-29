@@ -39,4 +39,3 @@ The analysis used YouTube Trending data covering **2017–2018**, containing **5
 
 The analysis suggests that repeated YouTube Trending appearances are associated with a combination of audience engagement, video settings, metadata, content categories, and geographical patterns. Videos that appeared multiple times generally had higher engagement volumes, while engagement ratios remained relatively similar. Although certain characteristics showed stronger associations with repeated trending, no single factor fully explained the pattern, and the findings demonstrate associations rather than causation.
 
-If you want, I can also make this **shorter and more polished into one professional paragraph** suitable for a project report, portfolio, or presentation description.
